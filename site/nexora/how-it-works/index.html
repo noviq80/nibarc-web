@@ -69,22 +69,6 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Every fact is a typed, addressable object.</h2>
-      <p class="lede">Session, evidence, requirement, conflict, decision, fit theme, delta item, blueprint section, test artifact, interface, risk, deliverable. Every node carries state, confidence, provenance, as-of, confirmed-by and supersedes. An object missing any of them cannot be promoted to memory.</p>
-    </div>
-    <div class="grid grid-2" style="align-items:center">
-      <div class="stack">
-        <p><span class="pill">proposed</span> → <span class="pill">confirmed</span> → <span class="pill">superseded</span></p>
-        <p class="muted">Only confirmed objects are memory. A draft is always labelled a draft.</p>
-      </div>
-      <p class="note">IDs are never reused or renumbered. In the field, a renumbering done outside Nexora silently broke 278 conflict citations. Nexora's counter makes that failure impossible.</p>
-    </div>
-  </div>
-</section>
-
 <section class="section on-ink">
   <div class="wrap">
     <div class="section-head"><h2>From a workshop to a signed blueprint.</h2></div>
@@ -121,30 +105,6 @@
   </div>
 </section>
 
-<section class="section on-ink">
-  <div class="wrap">
-    <div class="section-head"><h2>Those who decide, and those who do, are kept apart.</h2></div>
-    <div class="grid grid-7-5" style="align-items:start">
-      <table class="plain">
-        <thead><tr><th>Role</th><th>Rule</th><th>Override</th><th>Sign</th><th>Commit</th><th>Produce</th><th>Read</th></tr></thead>
-        <tbody>
-          <tr><td>Process expert</td><td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>—</td><td>Yes</td></tr>
-          <tr><td>Process owner</td><td>Yes</td><td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td></tr>
-          <tr><td>Program lead</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>—</td><td>Yes</td></tr>
-          <tr><td>Change and training lead</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Yes</td><td>Yes</td></tr>
-          <tr><td>Test lead</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Yes</td><td>Yes</td></tr>
-          <tr><td>Viewer</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Yes</td></tr>
-        </tbody>
-      </table>
-      <div class="claims" style="grid-template-columns:1fr">
-        <div><h4>Every ruling has a name</h4><p>Rulings bind, so each names a person who can be asked why.</p></div>
-        <div><h4>Reversal is supersession</h4><p>A new ruling replaces the old; the old stays readable in full.</p></div>
-        <div><h4>Refused before written</h4><p>A test lead attempting a ruling is stopped before anything reaches the record.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap">
     <div class="section-head">
@@ -167,37 +127,6 @@
 
 <section class="section on-ink">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Tests that prove your design, not SAP's standard.</h2>
-      <p class="lede">A pack that runs green and proves nothing is refused.</p>
-    </div>
-    <ol class="steps s4">
-      <li><h4>Test plan</h4><p>Cycles, coverage and traceability from the signed blueprint. Test lead approves.</p></li>
-      <li><h4>Test scenarios</h4><p>One per process variant, each with an outcome a tester can see. Process owner approves.</p></li>
-      <li><h4>Test cases</h4><p>Steps, test data and the negative cases each rule implies. Test lead approves.</p></li>
-      <li><h4>Results read</h4><p>Results in, coverage-weighted maturity out, anomalies flagged. You sign the read.</p></li>
-    </ol>
-    <div class="claims" style="margin-top:48px">
-      <div><h4>Every section has a test; critical sections have two</h4><p>An untested section is named up front, not discovered in UAT when it is expensive.</p></div>
-      <div><h4>At least fifteen percent are negative</h4><p>A rule that forbids something gets a test that tries it. In the field, 51% of 96 seeds were negative.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head"><h2>When something changes, see everything it touches.</h2></div>
-    <div class="grid grid-3">
-      <div class="rule-ink" style="padding-top:20px"><h3>Change Navigator</h3><p class="muted" style="margin-top:10px">Every artifact a change touches, with its next version. The bar is 95% recall: a miss is the failure; an extra is noise a person can discard.</p></div>
-      <div class="rule-ink" style="padding-top:20px"><h3>Change plan</h3><p class="muted" style="margin-top:10px">Who is affected and how they'll react: named groups, today's real practice, honest resistance, then training mapped to ADKAR stages with behavioural objectives.</p></div>
-      <div class="rule-ink" style="padding-top:20px"><h3>Process Cartographer</h3><p class="muted" style="margin-top:10px">The current process drawn in BPMN 2.0, with layout, so it opens in Signavio, Cloud ALM, Camunda or Visio. Every step carries the requirement and ruling behind it.</p></div>
-    </div>
-    <p class="note" style="margin-top:40px">Honest about coverage: "We can trace 7 affected artifacts; coverage in P2P is 40%, so there may be more."</p>
-  </div>
-</section>
-
-<section class="section on-ink">
-  <div class="wrap">
     <div class="section-head"><h2>Eighteen agents. Three roles. No self-approval.</h2></div>
     <div class="grid grid-3">
       <div class="rule-top"><h3>Authors <span class="muted" style="font-size:.6em">12</span></h3><p class="muted" style="margin-top:10px">Draft the work. Never approve it. Extractor, conflict detector, fit mapper, blueprint assembler, regenerator, test authors, change impact, brand steward.</p></div>
@@ -209,40 +138,6 @@
       <div><h4>Evals on every agent</h4><p>A regression gate runs on any model or prompt change.</p></div>
       <div><h4>Two providers, proven</h4><p>The runtime is trusted only after two vendors pass with real keys.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Fit is measured against a baseline you declare.</h2>
-      <p class="lede">Before a theme can be called standard or a gap, Nexora needs to know what standard means here. You declare the slice — platform, edition, release, region and the process areas in scope — and that pinned baseline is what every fit decision is checked against, so "fit to standard" means something specific rather than someone's recollection.</p>
-    </div>
-    <div class="grid grid-7-5" style="align-items:start">
-      <div class="frame"><img src="/nexora/assets/img/standards.d1b5d720.webp" alt="The standards corpus: declaring a slice by platform, edition, release and region, with the copyright switch set to references only" width="1280" height="630" loading="lazy"></div>
-      <div class="claims" style="grid-template-columns:1fr;gap:16px">
-        <div><h4>You dictate the scope</h4><p>No baseline is assumed. Nothing is pulled until you declare what belongs in it.</p></div>
-        <div><h4>References only, by default</h4><p>The corpus stores scope item IDs, titles, taxonomy and your own embeddings. SAP's copyrighted descriptions are not copied — the safe default, and the one we ship.</p></div>
-        <div><h4>Pinned, so fit is reproducible</h4><p>A theme checked last month was checked against the same release it would be checked against today.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section on-ink">
-  <div class="wrap grid grid-5-7" style="align-items:start">
-    <div class="stack">
-      <h2>Sovereign memory, portable by design.</h2>
-      <p class="lede">Every project declares one origin: fresh, inherit or consolidate. Consolidation raises every disagreement as a conflict and never picks a winner by precedence. Read-across stays within one customer — refused in code, and again by the database.</p>
-    </div>
-    <table class="plain ids">
-      <thead><tr><th>Export</th><th>What it is</th></tr></thead>
-      <tbody>
-        <tr><td>events.jsonl</td><td>Append-only log, the source of truth</td></tr>
-        <tr><td>graph.jsonld</td><td>Nodes and edges, regenerable</td></tr>
-        <tr><td>manifest.json</td><td>Counts and round-trip proof</td></tr>
-      </tbody>
-    </table>
   </div>
 </section>
 
