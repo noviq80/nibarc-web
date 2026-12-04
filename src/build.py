@@ -184,58 +184,31 @@ how = """
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap grid grid-5-7" style="align-items:start">
-    <div class="stack">
-      <h2>The Gatekeeper is the only way into memory.</h2>
-      <p class="lede">Six conditions, checked twice: the application explains every refusal in plain language, and a database trigger guarantees it. A test fails if the two ever disagree.</p>
-    </div>
-    <table class="plain ids">
-      <thead><tr><th>#</th><th>Condition</th><th>Why it exists</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>A named person confirmed it</td><td>Machine confidence is not ratification.</td></tr>
-        <tr><td>2</td><td>Requirements and rulings cite evidence</td><td>Without a citation it asserts what the record cannot support.</td></tr>
-        <tr><td>3</td><td>Every citation resolves</td><td>A citation pointing at nothing reads as support, so it is worse than none.</td></tr>
-        <tr><td>4</td><td>No superseded ground beneath it</td><td>Otherwise it is a confident fact on a decision that no longer holds.</td></tr>
-        <tr><td>5</td><td>Rulings carry rationale and rejected options</td><td>Six months on, the question is always "did we consider X?"</td></tr>
-        <tr><td>6</td><td>Confidence is stated</td><td>An unqualified assertion is the dangerous kind.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Signed means signed. Change means a new version.</h2>
-      <p class="lede">When a ruling lands, only the sections it touches are rebuilt. The rest stays byte-identical, and v1.0 stays retrievable forever.</p>
-    </div>
-    <div class="bp" aria-label="Blueprint versions: a ruling rebuilds only the sections it touches">
-      <span class="lab">v1.0 · signed</span><span class="cell">BP-1.1</span><span class="cell">BP-1.2</span><span class="cell">BP-2.1</span><span class="cell">BP-2.4</span><span class="cell">BP-3.2</span><span class="cell">BP-4.1</span>
-      <span class="lab" style="color:var(--seal)">a ruling lands</span><span class="state">identical</span><span class="state">identical</span><span class="state">identical</span><span class="state hot">rebuilt</span><span class="state hot">rebuilt</span><span class="state">identical</span>
-      <span class="lab">v1.1 · draft</span><span class="cell draft">BP-1.1</span><span class="cell draft">BP-1.2</span><span class="cell draft">BP-2.1</span><span class="cell rebuilt">BP-2.4</span><span class="cell rebuilt">BP-3.2</span><span class="cell draft">BP-4.1</span>
-    </div>
-    <div class="claims c4" style="margin-top:48px">
-      <div><h4>Immutable</h4><p>v1.0 stays retrievable byte for byte, forever.</p></div>
-      <div><h4>Scoped</h4><p>Only what the ruling touches is rebuilt.</p></div>
-      <div><h4>Committed</h4><p>A person reviews the diff and commits it.</p></div>
-      <div><h4>Governed</h4><p>Each change feeds the change control board.</p></div>
-    </div>
-  </div>
-</section>
-
 <section class="section on-ink">
   <div class="wrap">
-    <div class="section-head"><h2>Eighteen agents. Three roles. No self-approval.</h2></div>
-    <div class="grid grid-3">
-      <div class="rule-top"><h3>Authors <span class="muted" style="font-size:.6em">12</span></h3><p class="muted" style="margin-top:10px">Draft the work. Never approve it. Extractor, conflict detector, fit mapper, blueprint assembler, regenerator, test authors, change impact, brand steward.</p></div>
-      <div class="rule-top"><h3>Reviewers <span class="muted" style="font-size:.6em">2</span></h3><p class="muted" style="margin-top:10px">Check every draft, on a different model from its author. The auditor confirms each citation supports its claim; the judge rules on quality.</p></div>
-      <div class="rule-top"><h3>Readers <span class="muted" style="font-size:.6em">4</span></h3><p class="muted" style="margin-top:10px">Answer from the record. Never write. Aiden, navigator, documentarian, cartographer — every answer carries its citations.</p></div>
+    <div class="section-head">
+      <h2>No agent approves its own work.</h2>
+      <p class="lede">Eighteen agents, three roles &mdash; author, reviewer, approver &mdash; and the roles never collapse into one.</p>
     </div>
-    <div class="claims c3" style="margin-top:48px">
-      <div><h4>Model choice is configuration</h4><p>Each agent's provider and model is set in one file, never in code.</p></div>
-      <div><h4>Evals on every agent</h4><p>A regression gate runs on any model or prompt change.</p></div>
-      <div><h4>Two providers, proven</h4><p>The runtime is trusted only after two vendors pass with real keys.</p></div>
+    <div class="claims c3">
+      <div><h4>One door into memory</h4><p>The Gatekeeper checks six conditions &mdash; in the application, and again in the database.</p></div>
+      <div><h4>Signed means signed</h4><p>Change is a new version; v1.0 stays readable forever.</p></div>
+      <div><h4>Different models where it matters</h4><p>The reviewer runs on a different model than the author.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Aiden</span><h2>It read everything. It writes nothing.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Who said rebates settle monthly?&rdquo;</div>
+        <div class="a">K.&nbsp;S., Order-to-Cash lead &mdash; Session 7, 41:22. Ruled binding by R.M. the same week. The answer carries the recording, the ruling and the second.</div>
+        <div class="cites"><span>Session 7 &middot; 41:22</span><span>Ruling C-05</span></div>
+        <div class="tag">Every answer cites. Open the citation before you act on it.</div>
+      </div>
     </div>
   </div>
 </section>
@@ -321,6 +294,21 @@ deliverables = """
       <p class="lede">Every deliverable is generated into your own house template. The library is company-wide and organised by SAP Activate phase — replace any template and the next build uses it, so what Nexora produces arrives already looking like your firm's work rather than something that has to be reformatted.</p>
     </div>
     <div class="frame"><img src="/assets/img/templates.webp" alt="The template library: 48 templates organised by Activate phase, each with its format and an option to replace it" width="1280" height="630" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Aiden</span><h2>Ask what waits on a ruling.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Which deliverables wait on C-05?&rdquo;</div>
+        <div class="a">Twelve &mdash; the billing specification, two test packs, the change-impact analysis and eight more. Rule it, and they regenerate from the record overnight.</div>
+        <div class="cites"><span>Ruling C-05</span><span>12 deliverables</span><span>Auto-regenerated</span></div>
+        <div class="tag">Aiden reads the record. It never writes to it.</div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -437,128 +425,54 @@ HOME = """
   </div>
 </section>
 
-<section class="section on-ink">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Why one record, and not three tools.</h2>
-      <p class="lede">A ruling made in a workshop is the reason a line of code exists, and the reason a task closes. When the three live in one place, nothing has to be reconciled.</p>
-    </div>
-    <ol class="thread" aria-label="One decision travelling through the record">
-      <li><span class="id">S-07 · 00:23:15</span><b>Said in the room</b><q>Customs asks for origin on every line.</q><span>Logistics lead, workshop seven.</span></li>
-      <li><span class="id">R-0132 → DC-04</span><b>Ruled in the Brief</b><span>Batches carry origin. Process owner, round 3, options rejected recorded.</span></li>
-      <li><span class="id">BS-12 → TS-12 → code</span><b>Built and proved</b><span>Clean-core class built from the section, 18 of 18 unit tests, screenshots attached.</span></li>
-      <li><span class="id">T-118 · Health</span><b>Tracked in Manage</b><span>Task closed by the owner. Explore gate shows no open critical conflict in Logistics.</span></li>
-    </ol>
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Three ways programs arrive. One way they're kept.</h2>
+    <div class="section-head"><span class="kicker">Aiden</span><h2>Ask Aiden. It read everything.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;What breaks if we re-rule C-05?&rdquo;</div>
+        <div class="a">Twelve artifacts derive from C-05 &mdash; the billing specification, two test packs and the Explore gate among them. Each is listed, with the session and the second it rests on.</div>
+        <div class="cites"><span>Decision C-05</span><span>Session 7 &middot; 41:22</span><span>12 artifacts</span></div>
+        <div class="tag">Aiden reads the record. It never writes to it.</div>
+      </div>
     </div>
-    <div class="journeys">
-      <article>
-        <span class="jk">Greenfield</span>
-        <h3>No SAP yet.</h3>
-        <p>Workshops become cited, signed specifications; Forge turns them into tested code.</p>
-        <div class="jflow"><span>Brief</span><i></i><span>Specs</span><i></i><span>Build</span><i></i><span>Train</span></div>
-      </article>
-      <article>
-        <span class="jk">Acquisition</span>
-        <h3>Fit into the parent.</h3>
-        <p>The fit is decided against what the parent actually runs, not what people recall.</p>
-        <div class="jflow"><span>Brief</span><i></i><span>Parent system</span><i></i><span>Fit</span></div>
-      </article>
-      <article>
-        <span class="jk">Upgrade</span>
-        <h3>ECC to S/4HANA.</h3>
-        <p>Every custom object measured against S/4HANA; only what has to move is rebuilt.</p>
-        <div class="jflow"><span>Scan</span><i></i><span>Build</span><i></i><span>Prove</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section on-ink">
-  <div class="wrap">
-    <div class="section-head"><h2>You trigger. They produce. You approve.</h2></div>
-    <div class="model">
-      <div><span class="who">You</span><h3>Trigger</h3><p>Ingest a session, scan a system, modernize a class. Nothing runs by itself.</p></div>
-      <div><span class="who">The agents</span><h3>Produce</h3><p>Specialist agents draft; a second agent, on a different model, reviews every draft.</p></div>
-      <div><span class="who">You</span><h3>Approve</h3><p>Only a named person turns a draft into memory.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap grid grid-5-7">
-    <div class="stack">
-      <h2>Ask the record. Get the receipt.</h2>
-      <p class="lede">Aiden answers any question about the program and cites the session, the object and the second. It reads the record; it never writes to it.</p>
-      <p><a class="btn btn-primary" href="/brief/#aiden">Meet Aiden</a></p>
-    </div>
-    {AIDEN}
   </div>
 </section>
 
 <section class="section on-seal">
   <div class="wrap">
     <div class="section-head">
-      <h2>Proven in the field.</h2>
-      <p class="lede">Nexora runs live on S/4HANA programs today; every figure below is drawn from the delivered record.</p>
+      <h2>Running live today.</h2>
+      <p class="lede">Three S/4HANA programs. Every figure from the delivered record.</p>
     </div>
-    <div class="stories" style="color:#fff">
-      <article style="border-top-color:#fff">
-        <span class="sector" style="color:#F4A7B9">High-tech manufacturing · acquisition</span>
-        <h3>From eighteen workshops to a signed blueprint</h3>
-        <dl><dt>18</dt><dd>discovery workshops, two weeks on site</dd><dt>4,600</dt><dd>statements captured, each cited to its source</dd><dt>61 / 61</dt><dd>contradictions found and settled by their owners</dd><dt>7</dt><dd>ruling rounds; the generated deliverables rebuilt after each</dd></dl>
-        </article>
-      <article style="border-top-color:#fff">
-        <span class="sector" style="color:#F4A7B9">Consumer goods · greenfield</span>
-        <h3>An RFP pack read before the first workshop</h3>
-        <dl><dt>4</dt><dd>recorded review sessions and 26 documents</dd><dt>1,500</dt><dd>requirements extracted and cited, pre-kickoff</dd><dt>58</dt><dd>contradictions inside the customer's own pack</dd><dt>49</dt><dd>interfaces inventoried, 45 L3 processes scoped</dd></dl>
-        </article>
-      <article style="border-top-color:#fff">
-        <span class="sector" style="color:#F4A7B9">Retail and distribution · upgrade</span>
-        <h3>Legacy code read into the same record</h3>
-        <dl><dt>400+</dt><dd>custom objects scanned and documented</dd><dt>230</dt><dd>legacy-sourced requirements fed to the As-Is</dd><dt>85%</dt><dd>S/4HANA readiness, measured not estimated</dd><dt>DEV→PRD</dt><dd>clean-core code transported with its trace</dd></dl>
-        </article>
+    <div class="claims c3">
+      <div><h4>Nine days</h4><p>Consumer-brands acquisition: first recording to a board-ready verdict.</p></div>
+      <div><h4>Every ruling, a narrower estimate</h4><p>Industrial manufacturer: the program re-planned from its own requirements.</p></div>
+      <div><h4>Undocumented &rarr; clean core</h4><p>Food producer: twenty years of custom code became business facts, then code &mdash; traceable line by line.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-ink">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Agents produce. People approve.</h2>
+      <p class="lede">That is the whole model.</p>
+    </div>
+    <div class="claims c3">
+      <div><h4>No agent approves its own work</h4><p>Author, reviewer and approver are always different.</p></div>
+      <div><h4>Four human gates, only four</h4><p>Everything else is machine work, surfaced for a person.</p></div>
+      <div><h4>Sovereign by design</h4><p>Your walls, your Drive, your models. The memory exports as open JSONL.</p></div>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap">
-    <div class="section-head"><h2>Built to be believed.</h2></div>
-    <div class="grid grid-7-5" style="align-items:start">
-      <div class="claims">
-        <div><h4>Machines propose</h4><p>Only a named person turns a draft into memory.</p></div>
-        <div><h4>Models check models</h4><p>Author and reviewer run on different models.</p></div>
-        <div><h4>Rulings are never edited</h4><p>A change is a new ruling; the old one stays readable.</p></div>
-        <div><h4>Signed means signed</h4><p>The signed blueprint stays retrievable byte for byte.</p></div>
-      </div>
-      <div class="on-ink" style="border-radius:16px;padding:32px 30px">
-        <h3 style="margin-bottom:18px">Sovereign by design</h3>
-        <div class="stack" style="--s:12px;color:var(--on-ink-mute)">
-          <p>Runs inside your own environment; recordings and code never leave your systems.</p>
-          <p>Nothing crosses between customers &mdash; refused in code, and again by the database.</p>
-          <p>The memory exports as open JSONL, readable without Nexora.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="section on-seal">
   <div class="wrap" style="text-align:center">
-    <h2 style="max-width:none">See your own program in the record.</h2>
-    <p class="lede" style="margin:16px auto 0;max-width:62ch">One workshop recording is enough. We&rsquo;ll return the record Nexora makes from it.</p>
-    <div class="btn-row" style="justify-content:center;margin-top:30px">
-      <a class="btn" style="background:#fff;color:var(--seal)" href="mailto:{EMAIL}?subject=One%20workshop%20recording">Email us</a>
-      <a class="btn" style="border-color:rgba(255,255,255,.35);color:#fff" href="/how-it-works/">See how it works</a>
-    </div>
+    <h2>Start with one recording.</h2>
+    <p class="lede" style="margin:16px auto 0;max-width:62ch">We&rsquo;ll return the record Nexora makes from it.</p>
+    <div class="btn-row" style="justify-content:center;margin-top:28px"><a class="btn btn-seal" href="/contact/">Bring one workshop recording</a><a class="btn btn-ghost" href="/forge/">See Forge</a></div>
   </div>
 </section>
 """
@@ -569,77 +483,48 @@ BRIEF = """
   <div class="wrap">
     <span class="kicker">The Brief</span>
     <h1>Every word heard. Every decision kept.</h1>
-    <p class="lede">The Brief reads your workshops, cites every requirement to the second, finds the contradictions, and assembles the signed blueprint everything downstream derives from.</p>
+    <p class="lede">Workshops in. A signed, cited blueprint out.</p>
   </div>
 </section>
 
 <section class="section tight">
   <div class="wrap">
     <div class="frame"><img src="/assets/img/brief-live.webp" alt="The Brief: the program's front page, leading with the one ruling that matters today" width="1280" height="623" loading="eager" fetchpriority="high"></div>
-    <div class="frame-cap"><span>The Brief, live. The first ruling of the day, with the words behind it and the timestamp.</span><span>81 rulings waiting · 4,209 requirements captured · 72 fit themes mapped</span></div>
+    <div class="frame-cap"><span>The first ruling of the day, with the words behind it and the timestamp.</span><span>81 rulings waiting &middot; 4,209 requirements captured</span></div>
   </div>
 </section>
 
 <section class="section on-ink">
   <div class="wrap">
-    <div class="section-head"><h2>From a room full of people to a record you can sign.</h2></div>
+    <div class="section-head"><h2>Listen. Rule. Sign.</h2></div>
     <ol class="steps">
-      <li><h4>Listen</h4><p>Recordings and documents in, from your own Drive. Originals never leave it.</p></li>
-      <li><h4>Extract</h4><p>Atomic requirements, each cited to the second. Uncited is invalid.</p></li>
-      <li><h4>Contradict</h4><p>Disagreements found across sessions, both positions quoted to the second.</p></li>
-      <li class="gate"><h4>Rule</h4><p>A named expert decides. The ruling binds, and records what it rejected.</p></li>
-      <li class="gate"><h4>Sign</h4><p>A blueprint assembled from rulings. Immutable once signed.</p></li>
-      <li><h4>Derive</h4><p>Specs, tests, change impact, training and BPMN, all from the signed design.</p></li>
+      <li><h4>Listen</h4><p>Recordings in, from your own Drive. Every requirement cited to the second.</p></li>
+      <li class="gate"><h4>Rule</h4><p>Contradictions found across rooms; a named expert decides, and the ruling binds.</p></li>
+      <li class="gate"><h4>Sign</h4><p>A blueprint assembled from rulings. Immutable once signed. Everything downstream derives from it.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap grid grid-5-7" style="align-items:start">
+  <div class="wrap grid grid-5-7" style="align-items:center">
     <div class="stack">
       <h2>One page each morning: what needs you.</h2>
-      <p class="lede">The program's front page leads with the one decision that matters today, quotes the words behind it with the timestamp, and says how many artifacts wait on it.</p>
-      <div class="claims" style="grid-template-columns:1fr;gap:18px">
-        <div><h4>The Situation</h4><p>Rulings waiting, deliverables ready, AI spend against value delivered.</p></div>
-        <div><h4>The Queue</h4><p>Ranked by what each ruling unblocks, not by when it arrived.</p></div>
-        <div><h4>What Moved</h4><p>Every entry carries its receipt.</p></div>
-        <div><h4>The Manifest</h4><p>Every deliverable SAP Activate expects, and where each stands.</p></div>
-      </div>
+      <p class="lede">Ranked by what each ruling unblocks &mdash; not by when it arrived.</p>
     </div>
     <div class="frame"><img src="/assets/img/brief-demo.webp" alt="The Brief on the demo record: a revenue-recognition ruling holding twelve artifacts" width="1280" height="800" loading="lazy"></div>
   </div>
 </section>
 
-<section class="section on-ink" id="aiden">
-  <div class="wrap">
-    <div class="grid grid-5-7" style="align-items:start">
-      <div class="stack">
-        <span class="kicker">Aiden</span>
-        <h2>The one who read everything, and remembers who said it.</h2>
-        <p class="lede">Ask Aiden anything about the program; it answers from the record, with the ruling, the session and the second attached.</p>
-        <div class="claims" style="grid-template-columns:1fr;gap:18px;margin-top:8px">
-          <div><h4>Reads, never writes</h4><p>The record changes only through the four human gates.</p></div>
-          <div><h4>Every answer cites</h4><p>Decision, session and evidence chips under every claim.</p></div>
-          <div><h4>Two scopes</h4><p><strong>Record</strong> answers from confirmed memory; <strong>As-Is</strong> only from what Forge read out of the running system.</p></div>
-        </div>
-      </div>
-      {AIDEN}
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap">
-    <div class="grid grid-7-5" style="align-items:start">
-      <div class="frame"><img src="/assets/img/desk-demo.webp" alt="The Desk: produce, prove and remember commissions, each naming its reviewer and approver" width="1280" height="794" loading="lazy"></div>
-      <div class="stack">
-        <h2>The Desk. Everything you can ask for.</h2>
-        <p class="lede">Every line is something you commission. Each has a reviewer, and each ends with a person.</p>
-        <div class="grid grid-3" style="gap:24px;font-size:15px">
-          <div class="rule-top"><h4>Produce</h4><p class="muted">Ingest a session · Extract requirements · Find contradictions · Map fit · Assemble the blueprint</p></div>
-          <div class="rule-top"><h4>Prove</h4><p class="muted">Draft the test plan · Draft scenarios and cases · Evaluate results · Draft the change plan · Build a ruling pack</p></div>
-          <div class="rule-top"><h4>Remember</h4><p class="muted">Ask the record · Trace a change · Document the process · Draw it in BPMN 2.0 · Export the memory as JSONL</p></div>
-        </div>
+    <div class="section-head"><span class="kicker">Aiden</span><h2>The one who remembers who said it.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Where did requirement R-213 come from?&rdquo;</div>
+        <div class="a">Session 7, 41:22 &mdash; <em>&ldquo;rebates settle monthly, not quarterly.&rdquo;</em> Extracted that day, ruled by R.M., cited in blueprint &sect;3. The recording is one click away.</div>
+        <div class="cites"><span>Session 7 &middot; 41:22</span><span>Ruling C-05</span><span>Blueprint &sect;3</span></div>
+        <div class="tag">Aiden reads the record. It never writes to it.</div>
       </div>
     </div>
   </div>
@@ -662,103 +547,93 @@ FORGE = """
   <div class="wrap">
     <span class="kicker">Forge</span>
     <h1>Forge rewrites the ABAP you have, and writes what you never had.</h1>
-    <p class="lede">Nothing reaches your system until SAP&rsquo;s own checks pass and a person approves. Five stages; the last word is always a human&rsquo;s.</p>
+    <p class="lede">Five moves. SAP&rsquo;s own checks. A person&rsquo;s name on every decision.</p>
   </div>
 </section>
 
 <section class="section tight">
   <div class="wrap">
-    <ol class="stages five" aria-label="The five stages of Forge">
-      <li><a href="#connect"><span class="sk">01 · Connect</span><h3>Systems</h3><p>One lane. Writes on approval only.</p></a></li>
-      <li><a href="#scan"><span class="sk">02 · Scan</span><h3>Land</h3><p>Every object measured and counted.</p></a></li>
-      <li><a href="#map"><span class="sk">03 · Understand</span><h3>Map</h3><p>Five fates, decided one by one.</p></a></li>
-      <li><a href="#modernize"><span class="sk">04 · Convert</span><h3>Modernization</h3><p>Spec, rewrite, SAP&rsquo;s checks.</p></a></li>
-      <li><a href="#genesis"><span class="sk">05 · Create</span><h3>Genesis</h3><p>Typed requirement to live object.</p></a></li>
+    <ol class="stages five" aria-label="The five moves of Forge">
+      <li><a href="#know"><span class="sk">01</span><h3>Know</h3><p>What you actually run.</p></a></li>
+      <li><a href="#decide"><span class="sk">02</span><h3>Decide</h3><p>Every object. Your name.</p></a></li>
+      <li><a href="#build"><span class="sk">03</span><h3>Build</h3><p>Spec first. Then code.</p></a></li>
+      <li><a href="#prove"><span class="sk">04</span><h3>Prove</h3><p>On SAP. In green.</p></a></li>
+      <li><a href="#create"><span class="sk">05</span><h3>Create</h3><p>From a typed sentence.</p></a></li>
     </ol>
   </div>
 </section>
 
-<section class="section on-ink" id="connect">
+<section class="section" id="know">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">01 · Connect</span>
-      <h2>Your production system is never on the table.</h2>
-      <p class="lede">One governed lane: Forge reads freely, writes only on approval, refuses production &mdash; and it runs against an exported copy of your system without connecting us to anything.</p>
+      <span class="kicker">01 &middot; Know</span>
+      <h2>Know what you actually run.</h2>
+      <p class="lede">Every custom object graded for clean core and counted against production &mdash; from your system&rsquo;s own usage data.</p>
     </div>
-    <div class="frame"><img src="/assets/img/forge-connect.webp" alt="Forge stage one: a failed system check stated in the open, with read, write and production each shown with what the connection may currently do" width="1280" height="623" loading="eager" fetchpriority="high"></div>
-  </div>
-</section>
-
-<section class="section" id="scan">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="kicker">02 · Scan</span>
-      <h2>Four hundred and ninety-five custom objects. Two-thirds of them nobody calls.</h2>
-      <p class="lede">Every object graded against clean core and counted in production from your own usage data &mdash; so retiring, the cheapest move, is finally provable.</p>
-    </div>
-    <div class="frame"><img src="/assets/img/forge-scan.webp" alt="Forge stage two: the custom code inventory, sized by production calls, with clean-core grade, usage and readability counts" width="1280" height="623" loading="lazy"></div>
+    <div class="frame"><img src="/assets/img/ui-know.webp" alt="The Forge inventory: every custom object graded, counted and sized by production calls" width="1600" height="779" loading="eager" fetchpriority="high"></div>
     <div class="figures" style="margin-top:48px">
-      <div><div class="fig">330</div><p>objects with no calls in the usage window</p></div>
-      <div><div class="fig">6.2</div><p>clean-core rating across the estate</p></div>
-      <div><div class="fig">134</div><p>objects carrying real production load</p></div>
+      <div><div class="fig">495</div><p>custom objects, read in full</p></div>
+      <div><div class="fig">330</div><p>silent in production &mdash; retire candidates with evidence</p></div>
+      <div><div class="fig">6.2</div><p>clean-core rating, measured not estimated</p></div>
     </div>
   </div>
 </section>
 
-<section class="section on-ink" id="map">
+<section class="section on-ink" id="decide">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">03 · Understand</span>
-      <h2>Every object gets a decision, and every decision gets a name against it.</h2>
-      <p class="lede">Keep, retire, adapt, replace or rebuild: Forge proposes one in measurements, not adjectives &mdash; and the form will not submit without a person and a reason.</p>
+      <span class="kicker">02 &middot; Decide</span>
+      <h2>Every object gets a fate. Every fate gets a name.</h2>
+      <p class="lede">Forge proposes in measurements, not adjectives. A person records the call &mdash; with a reason, every time.</p>
     </div>
-    <div class="frame"><img src="/assets/img/forge-map.webp" alt="Forge stage three: the decision board, each object with its production usage, S/4 impact, clean-core grade and a proposed disposition" width="1280" height="623" loading="lazy"></div>
+    <div class="frame"><img src="/assets/img/ui-decide.webp" alt="The decision board: Forge proposes with evidence, a person records the decision with a reason" width="1600" height="779" loading="lazy"></div>
   </div>
 </section>
 
-<section class="section" id="modernize">
+<section class="section" id="build">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">04 · Convert</span>
-      <h2>Before Forge rewrites a line, it writes the specification nobody ever wrote.</h2>
-      <p class="lede">Recovered from the running code, bugs included, every rule quoting the lines it came from &mdash; the document your original developer never left behind.</p>
+      <span class="kicker">03 &middot; Build</span>
+      <h2>First the spec nobody wrote. Then the rewrite.</h2>
+      <p class="lede">Recovered from the running code and rebuilt beside it &mdash; every changed block marked in the code itself.</p>
     </div>
-    <div class="frame"><img src="/assets/img/forge-build.webp" alt="Forge stage four: the original read from SAP beside the candidate written by the agent, with every changed block marked in the code itself" width="1280" height="623" loading="lazy"></div>
+    <div class="frame"><img src="/assets/img/ui-build.webp" alt="Modernization: the original read from SAP beside the candidate written by the agent, with the approval pipeline above" width="1600" height="779" loading="lazy"></div>
   </div>
 </section>
 
-<section class="section on-seal" id="proof">
+<section class="section on-seal" id="prove">
   <div class="wrap">
     <div class="section-head">
-      <h2>Hollow is not a pass.</h2>
-      <p class="lede">Syntax, activation, ABAP Unit, ATC with clean core. Until all four have run and passed on SAP, the approve button is not disabled &mdash; it is unavailable.</p>
+      <span class="kicker">04 &middot; Prove</span>
+      <h2>Green means ran, and passed, on SAP.</h2>
+      <p class="lede">Syntax, activation, ABAP Unit, ATC with clean core &mdash; four checks on your system, then one human approval. An override is itself a recorded, reasoned decision.</p>
     </div>
-    <div class="frame"><img src="/assets/img/forge-proof.webp" alt="The approval gate: four SAP checks shown unfilled where they have not run, with approve and activate unavailable" width="1280" height="623" loading="lazy"></div>
+    <div class="frame"><img src="/assets/img/ui-prove.webp" alt="The gate: four SAP checks passed on the customer system, approval by a named person who is never the author" width="1600" height="779" loading="lazy"></div>
   </div>
 </section>
 
-<section class="section on-ink" id="genesis">
+<section class="section on-ink" id="create">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">05 · Create</span>
-      <h2>And what you never had, from a requirement someone typed.</h2>
-      <p class="lede">A few plain sentences, stored exactly as given with their hash, carried to a specification you approve and a real object activated on SAP.</p>
+      <span class="kicker">05 &middot; Create</span>
+      <h2>Type a requirement. Receive a working object.</h2>
+      <p class="lede">Stored exactly as written, specified, approved and activated &mdash; its whole history carried in the code.</p>
     </div>
-    <div class="frame"><img src="/assets/img/forge-genesis.webp" alt="Forge stage five: a requirement stored exactly as typed with its SHA-256, and the five gates from requirement to activation" width="1280" height="623" loading="lazy"></div>
+    <div class="frame"><img src="/assets/img/ui-create.webp" alt="Genesis: a typed requirement stored with its hash, carried through five green gates to a live object on SAP" width="1600" height="779" loading="lazy"></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Everything on this page says where it came from.</h2>
-      <p class="lede">Every statement in the product is badged by origin &mdash; and only one badge unlocks approval.</p>
-    </div>
-    <div class="grid grid-4">
-      <div class="blk"><h4>Read from the system</h4><p>Measured. No model involved.</p></div>
-      <div class="blk"><h4>Typed by a person</h4><p>Stored as written, hashed, dated.</p></div>
-      <div class="blk"><h4>Written by the agent</h4><p>Cited, and never mistaken for proof.</p></div>
-      <div class="blk"><h4>Checked on SAP</h4><p>The only badge SAP signed.</p></div>
+    <div class="section-head"><span class="kicker">Aiden</span><h2>Then ask it anything it read.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Why was the pricing table replaced in this report?&rdquo;</div>
+        <div class="a">Spec &sect;4 replaces direct <em>KONV</em> reads with SAP&rsquo;s pricing interface &mdash; KONV isn&rsquo;t released on S/4. Decided by R.M., recorded 14&nbsp;Nov. Three changed blocks, marked in the code.</div>
+        <div class="cites"><span>Spec v2 &middot; &sect;4</span><span>Decision D-112</span><span>Code &middot; MOD-DA6D</span></div>
+        <div class="tag">Aiden reads the record. It never writes to it.</div>
+      </div>
     </div>
   </div>
 </section>
@@ -779,90 +654,51 @@ MANAGE = """
 <section class="page-head">
   <div class="wrap">
     <span class="kicker">Manage</span>
-    <h1>Run the program from the record it is built on.</h1>
-    <p class="lede">The plan, the people, the work and the gates &mdash; read straight from the record, so Manage and Governance can never disagree.</p>
+    <h1>A date is not a plan. The gate is.</h1>
+    <p class="lede">The plan, the people and the gates &mdash; read straight from the record, so Manage can never disagree with the truth.</p>
   </div>
 </section>
 
 <section class="section tight">
   <div class="wrap">
     <div class="frame"><img src="/assets/img/manage-plan.webp" alt="Manage, Plan: the Explore quality gate counting down, with critical conflicts, gates and overdue tasks, above a phase board" width="1280" height="623" loading="eager" fetchpriority="high"></div>
-    <div class="frame-cap"><span>The plan leads with the next gate and what stands between you and it.</span><span>7 critical conflicts open · gates on track · 2 overdue</span></div>
-  </div>
-</section>
-
-<section class="section on-seal">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>One platform. Many programs. Nothing shared between them.</h2>
-      <p class="lede">Every project grouped by customer, each with its own members, Drive and record &mdash; and nothing read across customers, ever.</p>
-    </div>
-    <div class="grid grid-2" style="align-items:start">
-      <div>
-        <div class="frame"><img src="/assets/img/portfolio.webp" alt="The portfolio: projects grouped by customer, each with settings, members and Drive" width="1280" height="623" loading="lazy"></div>
-        <h4 style="margin-top:20px;color:#fff">Projects, by customer</h4>
-        <p style="margin-top:6px;color:rgba(255,255,255,.8)">Each project declares one origin at creation, immutable from then on.</p>
-      </div>
-      <div>
-        <div class="frame"><img src="/assets/img/platform-metrics.webp" alt="Instance metrics: projects, customers, agent runs, spend, error rate and latency, broken down by project, customer and model" width="1280" height="630" loading="lazy"></div>
-        <h4 style="margin-top:20px;color:#fff">What it ran, and what it cost</h4>
-        <p style="margin-top:6px;color:rgba(255,255,255,.8)">Agent runs, failures, latency and spend &mdash; per project, per customer, per model.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Every area has its judge.</h2>
-      <p class="lede">Each business domain has exactly one owner whose ruling binds &mdash; and an unowned area cannot have its conflicts ruled, so the count is shown up front.</p>
-    </div>
-    <div class="frame"><img src="/assets/img/process-areas.webp" alt="Process areas: each domain owned, with owner, tenure start, and hand over, end tenure and history actions" width="1280" height="623" loading="lazy"></div>
+    <div class="frame-cap"><span>The plan leads with the next gate and what stands between you and it.</span><span>7 critical conflicts open &middot; gates on track</span></div>
   </div>
 </section>
 
 <section class="section on-ink">
   <div class="wrap">
-    <div class="section-head">
-      <h2>A date is not a plan. The gate is.</h2>
-      <p class="lede">A gate opens when the record says it can &mdash; checked against open conflicts and signed deliverables, not a status someone typed in a meeting.</p>
+    <div class="claims c3">
+      <div><h4>Gates read from the record</h4><p>A gate opens when the open conflicts and signed deliverables say it can &mdash; not when a status is typed.</p></div>
+      <div><h4>Every area has its judge</h4><p>Exactly one owner per business domain, whose ruling binds. Unowned means unrulable.</p></div>
+      <div><h4>One cost model</h4><p>Change an allocation and every figure moves together. An over-allocated person is a headline.</p></div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>The plan holds — except the ABAP lead at 120% in Realize.</h2>
-      <p class="lede">One model, not a stack of spreadsheets: change an allocation and every figure moves together.</p>
-    </div>
     <div class="frame"><img src="/assets/img/manage-delivery.webp" alt="Manage, Delivery Plan: total effort, plan cost, duration and peak loading above a workstream timeline" width="1280" height="623" loading="lazy"></div>
     <div class="figures" style="margin-top:48px">
       <div><div class="fig">5,200</div><p>person-days, derived from the resource profiles</p></div>
       <div><div class="fig">17</div><p>months across five SAP Activate phases</p></div>
-      <div><div class="fig">19.7</div><p>concurrent FTE at peak loading, in Realize</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section on-ink">
-  <div class="wrap grid grid-7-5" style="align-items:start">
-    <div class="frame"><img src="/assets/img/manage-people.webp" alt="Manage, the people view: each resource shown by initials and role with allocation per phase" width="1280" height="623" loading="lazy"></div>
-    <div class="stack">
-      <h2>The work and the people, from one model.</h2>
-      <p class="lede">By workstream or by person &mdash; and Forge (Code) sits in the plan like any other workstream, because generated code still has to be reviewed by someone.</p>
+      <div><div class="fig">19.7</div><p>concurrent FTE at peak, in Realize</p></div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Needs someone, before to-do.</h2>
-      <p class="lede">The work list opens with what is stuck and how late it is &mdash; and every row names an owner, so &ldquo;who is blocking this&rdquo; is answered on the page.</p>
+    <div class="section-head"><span class="kicker">Aiden</span><h2>Ask why, not just what.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Why is the Explore gate still shut?&rdquo;</div>
+        <div class="a">Two critical conflicts are open in Order-to-Cash; both wait on R.M. The gate reads them from the record &mdash; close them, and it opens.</div>
+        <div class="cites"><span>Gate &middot; Explore</span><span>Conflicts C-05, C-11</span><span>Owner R.M.</span></div>
+        <div class="tag">Aiden reads the record. It never writes to it.</div>
+      </div>
     </div>
-    <div class="frame"><img src="/assets/img/manage-work.webp" alt="Manage, Work: a Needs Someone section with overdue items above the to-do list" width="1280" height="623" loading="lazy"></div>
   </div>
 </section>
 
@@ -870,7 +706,7 @@ MANAGE = """
   <div class="wrap grid grid-7-5">
     <div>
       <h2>Why a gate stays shut is never a mystery.</h2>
-      <p class="lede" style="margin-top:16px">The Explore gate reads the open critical conflicts from the Brief. The Realize gate reads the readiness gate from Forge. Manage shows the state; the record holds the reason.</p>
+      <p class="lede" style="margin-top:16px">Manage shows the state; the record holds the reason.</p>
     </div>
     <div class="btn-row" style="justify-content:flex-end;gap:12px"><a class="btn btn-ghost" style="border-color:rgba(255,255,255,.4);color:#fff" href="/brief/">The Brief</a><a class="btn btn-ghost" style="border-color:rgba(255,255,255,.4);color:#fff" href="/forge/">Forge</a></div>
   </div>

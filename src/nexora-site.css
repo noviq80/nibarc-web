@@ -424,3 +424,41 @@ details.mfull .mnote{margin-top:6px}
 .pb-note a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.32)}
 .pb-note a:hover{border-bottom-color:#7D92FF;color:#7D92FF}
 @media (max-width:760px){.pb-note{display:none}}
+
+
+/* ---- Forge: five-stage rail and the twelve questions ---- */
+.stages.five{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.stages.five a{padding:20px 18px 22px}
+.stages.five h3{font-size:22px;margin:6px 0 7px}
+.stages.five p{font-size:14.5px;line-height:1.45}
+@media (max-width:1180px){.stages.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.stages.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.stages.five{grid-template-columns:1fr}}
+.qlist{list-style:none;margin:0;padding:0;columns:2;column-gap:64px}
+.qlist li{break-inside:avoid;display:flex;gap:16px;align-items:baseline;padding:13px 0;
+  border-bottom:1px solid rgba(255,255,255,.18);font-size:18px;color:#fff}
+.qlist li span{font-family:var(--mono);font-size:12px;color:rgba(255,255,255,.65);flex:none}
+@media (max-width:760px){.qlist{columns:1}.qlist li{font-size:16.5px}}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,44px)}
+@media (max-width:900px){.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid-4{grid-template-columns:1fr}}
+.blk{border-top:2px solid var(--ink);padding-top:16px}
+.blk h4{margin-bottom:8px}
+.blk p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* ---- Aiden strip ---- */
+.aiden{background:var(--ink);border-radius:20px;padding:40px 44px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.section.on-ink .aiden,.section.on-seal .aiden{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.aiden .badge{width:54px;height:54px;border-radius:15px;background:var(--seal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:600;font-family:var(--serif,Georgia),serif}
+.aiden .q{font-family:var(--mono);font-size:13.5px;letter-spacing:.02em;color:rgba(243,241,236,.6);margin-bottom:12px}
+.aiden .a{font-size:19px;line-height:1.55;color:#F3F1EC;max-width:64ch}
+.aiden .a em{color:#fff;font-style:normal;font-weight:600}
+.aiden .cites{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.aiden .cites span{font-family:var(--mono);font-size:11px;padding:5px 12px;border-radius:999px;border:1px solid rgba(243,241,236,.25);color:rgba(243,241,236,.75)}
+.aiden .tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,241,236,.42);margin-top:16px}
+@media(max-width:700px){.aiden{grid-template-columns:1fr;padding:28px 24px}.aiden .a{font-size:17px}}
+
+/* claims on seal/ink */
+.on-seal .claims h4,.on-ink .claims h4{color:#fff}
+.on-seal .claims p,.on-ink .claims p{color:rgba(255,255,255,.78)}
+.on-seal .claims>div,.on-ink .claims>div{border-top-color:rgba(255,255,255,.35)}

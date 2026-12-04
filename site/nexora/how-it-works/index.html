@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/nexora/assets/css/site.7276da7d.css">
+<link rel="stylesheet" href="/nexora/assets/css/site.fdf4de36.css">
 <script defer data-domain="nibarc.com" src="https://plausible.io/js/script.js"></script>
 </head>
 <body>
@@ -85,58 +85,31 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap grid grid-5-7" style="align-items:start">
-    <div class="stack">
-      <h2>The Gatekeeper is the only way into memory.</h2>
-      <p class="lede">Six conditions, checked twice: the application explains every refusal in plain language, and a database trigger guarantees it. A test fails if the two ever disagree.</p>
-    </div>
-    <table class="plain ids">
-      <thead><tr><th>#</th><th>Condition</th><th>Why it exists</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>A named person confirmed it</td><td>Machine confidence is not ratification.</td></tr>
-        <tr><td>2</td><td>Requirements and rulings cite evidence</td><td>Without a citation it asserts what the record cannot support.</td></tr>
-        <tr><td>3</td><td>Every citation resolves</td><td>A citation pointing at nothing reads as support, so it is worse than none.</td></tr>
-        <tr><td>4</td><td>No superseded ground beneath it</td><td>Otherwise it is a confident fact on a decision that no longer holds.</td></tr>
-        <tr><td>5</td><td>Rulings carry rationale and rejected options</td><td>Six months on, the question is always "did we consider X?"</td></tr>
-        <tr><td>6</td><td>Confidence is stated</td><td>An unqualified assertion is the dangerous kind.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Signed means signed. Change means a new version.</h2>
-      <p class="lede">When a ruling lands, only the sections it touches are rebuilt. The rest stays byte-identical, and v1.0 stays retrievable forever.</p>
-    </div>
-    <div class="bp" aria-label="Blueprint versions: a ruling rebuilds only the sections it touches">
-      <span class="lab">v1.0 · signed</span><span class="cell">BP-1.1</span><span class="cell">BP-1.2</span><span class="cell">BP-2.1</span><span class="cell">BP-2.4</span><span class="cell">BP-3.2</span><span class="cell">BP-4.1</span>
-      <span class="lab" style="color:var(--seal)">a ruling lands</span><span class="state">identical</span><span class="state">identical</span><span class="state">identical</span><span class="state hot">rebuilt</span><span class="state hot">rebuilt</span><span class="state">identical</span>
-      <span class="lab">v1.1 · draft</span><span class="cell draft">BP-1.1</span><span class="cell draft">BP-1.2</span><span class="cell draft">BP-2.1</span><span class="cell rebuilt">BP-2.4</span><span class="cell rebuilt">BP-3.2</span><span class="cell draft">BP-4.1</span>
-    </div>
-    <div class="claims c4" style="margin-top:48px">
-      <div><h4>Immutable</h4><p>v1.0 stays retrievable byte for byte, forever.</p></div>
-      <div><h4>Scoped</h4><p>Only what the ruling touches is rebuilt.</p></div>
-      <div><h4>Committed</h4><p>A person reviews the diff and commits it.</p></div>
-      <div><h4>Governed</h4><p>Each change feeds the change control board.</p></div>
-    </div>
-  </div>
-</section>
-
 <section class="section on-ink">
   <div class="wrap">
-    <div class="section-head"><h2>Eighteen agents. Three roles. No self-approval.</h2></div>
-    <div class="grid grid-3">
-      <div class="rule-top"><h3>Authors <span class="muted" style="font-size:.6em">12</span></h3><p class="muted" style="margin-top:10px">Draft the work. Never approve it. Extractor, conflict detector, fit mapper, blueprint assembler, regenerator, test authors, change impact, brand steward.</p></div>
-      <div class="rule-top"><h3>Reviewers <span class="muted" style="font-size:.6em">2</span></h3><p class="muted" style="margin-top:10px">Check every draft, on a different model from its author. The auditor confirms each citation supports its claim; the judge rules on quality.</p></div>
-      <div class="rule-top"><h3>Readers <span class="muted" style="font-size:.6em">4</span></h3><p class="muted" style="margin-top:10px">Answer from the record. Never write. Aiden, navigator, documentarian, cartographer — every answer carries its citations.</p></div>
+    <div class="section-head">
+      <h2>No agent approves its own work.</h2>
+      <p class="lede">Eighteen agents, three roles &mdash; author, reviewer, approver &mdash; and the roles never collapse into one.</p>
     </div>
-    <div class="claims c3" style="margin-top:48px">
-      <div><h4>Model choice is configuration</h4><p>Each agent's provider and model is set in one file, never in code.</p></div>
-      <div><h4>Evals on every agent</h4><p>A regression gate runs on any model or prompt change.</p></div>
-      <div><h4>Two providers, proven</h4><p>The runtime is trusted only after two vendors pass with real keys.</p></div>
+    <div class="claims c3">
+      <div><h4>One door into memory</h4><p>The Gatekeeper checks six conditions &mdash; in the application, and again in the database.</p></div>
+      <div><h4>Signed means signed</h4><p>Change is a new version; v1.0 stays readable forever.</p></div>
+      <div><h4>Different models where it matters</h4><p>The reviewer runs on a different model than the author.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Aiden</span><h2>It read everything. It writes nothing.</h2></div>
+    <div class="aiden">
+      <div class="badge">&sect;</div>
+      <div>
+        <div class="q">&ldquo;Who said rebates settle monthly?&rdquo;</div>
+        <div class="a">K.&nbsp;S., Order-to-Cash lead &mdash; Session 7, 41:22. Ruled binding by R.M. the same week. The answer carries the recording, the ruling and the second.</div>
+        <div class="cites"><span>Session 7 &middot; 41:22</span><span>Ruling C-05</span></div>
+        <div class="tag">Every answer cites. Open the citation before you act on it.</div>
+      </div>
     </div>
   </div>
 </section>
