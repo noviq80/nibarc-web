@@ -270,7 +270,9 @@ table.plain.ids td:first-child{font-family:var(--mono);font-size:12.5px;color:va
 
 /* ---------- footer ---------- */
 .site-footer{border-top:1px solid var(--rule);padding:40px 0 48px;color:var(--muted);font-size:14px}
-.site-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 32px;align-items:flex-end}
+.site-footer .wrap{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:24px 28px;align-items:flex-end}
+.site-footer nav{justify-content:flex-end}
+@media(max-width:980px){.site-footer .wrap{flex-wrap:wrap}}
 .foot-brand img{height:56px;width:auto}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}
 .site-footer a{text-decoration:none}
@@ -409,7 +411,8 @@ details.mfull summary:hover,details.mfull[open] summary{color:var(--seal)}
 details.mfull .mnote{margin-top:6px}
 @media (max-width:900px){.msrow{grid-template-columns:40px 1fr 110px;gap:12px}.msrow .ds,.msrow .nx{display:none}}
 
-.site-footer .byline{margin:16px 0 0;font-size:14.5px;color:var(--muted);max-width:46ch}
+.site-footer .byline{margin:16px 0 0;font-size:14.5px;color:var(--muted);white-space:nowrap}
+@media(max-width:720px){.site-footer .byline{white-space:normal}}
 .site-footer .byline a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--seal)}
 .site-footer .byline a:hover{color:var(--seal)}
 
